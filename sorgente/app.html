@@ -941,6 +941,26 @@ h3{font-family:var(--font-display);font-weight:700;font-size:23px;line-height:1.
   body.tablet #riepilogo #riep-conferma{min-height:80px;font-size:26px}
   body.tablet #riepilogo #riep-indietro{align-self:center;min-height:44px;border:none;background:transparent;text-decoration:underline;color:var(--muted);font-size:16px}
 }
+/* ===== Natale (dal 1° dicembre al 6 gennaio): solo aspetto, tasti e colori restano uguali ===== */
+html.natale body{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22240%22 height=%22240%22 viewBox=%220 0 240 240%22%3E%3Cg stroke=%22%23B89B6E%22 stroke-opacity=%220.32%22 stroke-width=%221.6%22 stroke-linecap=%22round%22%3E%3Cline x1=%2221.0%22 y1=%2240.0%22 x2=%2239.0%22 y2=%2240.0%22/%3E%3Cline x1=%2225.5%22 y1=%2232.2%22 x2=%2234.5%22 y2=%2247.8%22/%3E%3Cline x1=%2234.5%22 y1=%2232.2%22 x2=%2225.5%22 y2=%2247.8%22/%3E%3C/g%3E%3Cpath d=%22M120 17 L121.4 20.6 L125 22 L121.4 23.4 L120 27 L118.6 23.4 L115 22 L118.6 20.6Z%22 fill=%22%23B89B6E%22 fill-opacity=%220.3%22/%3E%3Cpath d=%22M190 48 L197 58 H194 L200 67 H180 L186 58 H183Z%22 fill=%22%237E9B7A%22 fill-opacity=%220.22%22/%3E%3Crect x=%22188.5%22 y=%2267%22 width=%223%22 height=%224%22 fill=%22%237E9B7A%22 fill-opacity=%220.22%22/%3E%3Cg stroke=%22%23B89B6E%22 stroke-opacity=%220.26%22 stroke-width=%221.6%22 stroke-linecap=%22round%22%3E%3Cline x1=%22144.0%22 y1=%22120.0%22 x2=%22156.0%22 y2=%22120.0%22/%3E%3Cline x1=%22147.0%22 y1=%22114.8%22 x2=%22153.0%22 y2=%22125.2%22/%3E%3Cline x1=%22153.0%22 y1=%22114.8%22 x2=%22147.0%22 y2=%22125.2%22/%3E%3C/g%3E%3Cpath d=%22M60 136 L61.1 138.9 L64 140 L61.1 141.1 L60 144 L58.9 141.1 L56 140 L58.9 138.9Z%22 fill=%22%23B89B6E%22 fill-opacity=%220.28%22/%3E%3Cpath d=%22M40 191 L47 201 H44 L50 210 H30 L36 201 H33Z%22 fill=%22%237E9B7A%22 fill-opacity=%220.2%22/%3E%3Crect x=%2238.5%22 y=%22210%22 width=%223%22 height=%224%22 fill=%22%237E9B7A%22 fill-opacity=%220.2%22/%3E%3Cg stroke=%22%23B89B6E%22 stroke-opacity=%220.3%22 stroke-width=%221.6%22 stroke-linecap=%22round%22%3E%3Cline x1=%22197.0%22 y1=%22185.0%22 x2=%22213.0%22 y2=%22185.0%22/%3E%3Cline x1=%22201.0%22 y1=%22178.1%22 x2=%22209.0%22 y2=%22191.9%22/%3E%3Cline x1=%22209.0%22 y1=%22178.1%22 x2=%22201.0%22 y2=%22191.9%22/%3E%3C/g%3E%3Cpath d=%22M110 194 L111.7 198.3 L116 200 L111.7 201.7 L110 206 L108.3 201.7 L104 200 L108.3 198.3Z%22 fill=%22%23B89B6E%22 fill-opacity=%220.24%22/%3E%3C/svg%3E");background-size:240px 240px}
+html.natale .testata{position:relative;z-index:6}
+html.natale .testata::before,html.natale .testata::after{content:"";position:absolute;left:0;right:0;top:100%;height:22px;margin-top:-3px;pointer-events:none;background-repeat:repeat-x;background-size:120px 22px}
+html.natale .testata::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%2222%22 viewBox=%220 0 120 22%22%3E%3Cpath d=%22M0 3 Q15 9 30 3 T60 3 T90 3 T120 3%22 fill=%22none%22 stroke=%22%234A4536%22 stroke-width=%221.6%22/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%2222%22 viewBox=%220 0 120 22%22%3E%3Crect x=%2213%22 y=%226%22 width=%224%22 height=%223%22 rx=%221%22 fill=%22%236B6450%22/%3E%3Cellipse cx=%2215%22 cy=%2214%22 rx=%223.6%22 ry=%225.4%22 fill=%22%23E0453A%22/%3E%3Cellipse cx=%2213.8%22 cy=%2212%22 rx=%221%22 ry=%221.8%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%2273%22 y=%226%22 width=%224%22 height=%223%22 rx=%221%22 fill=%22%236B6450%22/%3E%3Cellipse cx=%2275%22 cy=%2214%22 rx=%223.6%22 ry=%225.4%22 fill=%22%23F2C14E%22/%3E%3Cellipse cx=%2273.8%22 cy=%2212%22 rx=%221%22 ry=%221.8%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3C/svg%3E")}
+html.natale .testata::after{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%2222%22 viewBox=%220 0 120 22%22%3E%3Crect x=%2243%22 y=%226%22 width=%224%22 height=%223%22 rx=%221%22 fill=%22%236B6450%22/%3E%3Cellipse cx=%2245%22 cy=%2214%22 rx=%223.6%22 ry=%225.4%22 fill=%22%233FA162%22/%3E%3Cellipse cx=%2243.8%22 cy=%2212%22 rx=%221%22 ry=%221.8%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22103%22 y=%226%22 width=%224%22 height=%223%22 rx=%221%22 fill=%22%236B6450%22/%3E%3Cellipse cx=%22105%22 cy=%2214%22 rx=%223.6%22 ry=%225.4%22 fill=%22%234C8FE0%22/%3E%3Cellipse cx=%22103.8%22 cy=%2212%22 rx=%221%22 ry=%221.8%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3C/svg%3E")}
+html.natale .fascia{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22150%22 height=%2290%22 viewBox=%220 0 150 90%22%3E%3Cg stroke=%22%23fff%22 stroke-opacity=%220.22%22 stroke-width=%221.6%22 stroke-linecap=%22round%22%3E%3Cline x1=%22106.0%22 y1=%2230.0%22 x2=%22130.0%22 y2=%2230.0%22/%3E%3Cline x1=%22112.0%22 y1=%2219.6%22 x2=%22124.0%22 y2=%2240.4%22/%3E%3Cline x1=%22124.0%22 y1=%2219.6%22 x2=%22112.0%22 y2=%2240.4%22/%3E%3C/g%3E%3Cg stroke=%22%23fff%22 stroke-opacity=%220.16%22 stroke-width=%221.6%22 stroke-linecap=%22round%22%3E%3Cline x1=%2271.0%22 y1=%2264.0%22 x2=%2285.0%22 y2=%2264.0%22/%3E%3Cline x1=%2274.5%22 y1=%2257.9%22 x2=%2281.5%22 y2=%2270.1%22/%3E%3Cline x1=%2281.5%22 y1=%2257.9%22 x2=%2274.5%22 y2=%2270.1%22/%3E%3C/g%3E%3Cpath d=%22M140 64 L141.1 66.9 L144 68 L141.1 69.1 L140 72 L138.9 69.1 L136 68 L138.9 66.9Z%22 fill=%22%23fff%22 fill-opacity=%220.2%22/%3E%3Cpath d=%22M52 23 L52.8 25.2 L55 26 L52.8 26.8 L52 29 L51.2 26.8 L49 26 L51.2 25.2Z%22 fill=%22%23fff%22 fill-opacity=%220.16%22/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 8px top 4px;background-size:150px 90px}
+html.natale .fascia-in{padding-top:24px}
+html.natale #eyebrow::after{content:" · Buone feste ✨";letter-spacing:.12em}
+html.natale .logo{position:relative}
+html.natale .logo::after{content:"";position:absolute;width:30px;height:27px;top:-15px;left:-9px;transform:rotate(-18deg);background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2234%22 height=%2230%22 viewBox=%220 0 34 30%22%3E%3Cpath d=%22M5 24 C7 12 15 4 25 5 C29 6 31 10 30 14 C28 11 25 10 22 12 C24 16 26 20 27 24Z%22 fill=%22%23C8322B%22/%3E%3Cpath d=%22M9 18 C12 10 18 7 24 8%22 fill=%22none%22 stroke=%22%23fff%22 stroke-opacity=%22.25%22 stroke-width=%222%22/%3E%3Crect x=%223%22 y=%2221%22 width=%2227%22 height=%227%22 rx=%223.5%22 fill=%22%23FBF7EE%22/%3E%3Ccircle cx=%2229%22 cy=%2215%22 r=%224%22 fill=%22%23FBF7EE%22/%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none}
+@media (prefers-reduced-motion: no-preference){
+  html.natale .testata::after{animation:natale-luci 2.6s ease-in-out infinite alternate}
+  html.natale .testata::before{animation:natale-luci 2.6s ease-in-out -1.3s infinite alternate}
+}
+@keyframes natale-luci{from{opacity:.45}to{opacity:1}}
+.neve{position:fixed;inset:0;z-index:90;pointer-events:none;overflow:hidden;transition:opacity .8s}
+.neve.finita{opacity:0}
+.neve span{position:absolute;top:-30px;color:#A7C3DB;text-shadow:0 0 3px rgba(255,255,255,.9),0 0 1px #6E8FAA;font-family:system-ui,sans-serif;line-height:1;animation:natale-neve linear forwards}
+@keyframes natale-neve{to{transform:translate(var(--dx,0),105vh) rotate(200deg)}}
 </style>
 
 <header class="testata">
@@ -10446,6 +10466,35 @@ async function avviaSupabase(){
   if (S.sospeso) return mostraSospeso();
   mostraAccesso(S.azzerato ? "Il titolare ti ha tolto l'accesso. Se è uno sbaglio, chiedigli di aggiungerti di nuovo: ti darà un codice." : "");
 }
+
+/* Natale: decorazioni dal 1° dicembre al 6 gennaio (il 7 gennaio spariscono da sole).
+   Cambia solo l'aspetto. Per provarle in un altro giorno: ?natale nell'indirizzo. */
+function eNatale(){
+  if (/[?&]natale\b/.test(location.search)) return true;
+  const d = new Date(), m = d.getMonth() + 1, g = d.getDate();
+  return m === 12 || (m === 1 && g <= 6);
+}
+/* qualche fiocco di neve che scende per circa 3 secondi quando si apre l'app, poi si ferma */
+function neveNatale(){
+  try { if (matchMedia("(prefers-reduced-motion: reduce)").matches) return; } catch(e){}
+  const n = document.createElement("div");
+  n.className = "neve"; n.setAttribute("aria-hidden", "true");
+  for (let i = 0; i < 34; i++){
+    const f = document.createElement("span");
+    f.textContent = "\u2744\uFE0E";
+    f.style.left = (Math.random() * 100) + "%";
+    f.style.fontSize = (12 + Math.random() * 14) + "px";
+    f.style.opacity = (0.55 + Math.random() * 0.45).toFixed(2);
+    f.style.setProperty("--dx", ((Math.random() - 0.5) * 80).toFixed(0) + "px");
+    f.style.animationDuration = (2.2 + Math.random() * 1).toFixed(2) + "s";
+    f.style.animationDelay = (Math.random() * 0.7).toFixed(2) + "s";
+    n.appendChild(f);
+  }
+  document.body.appendChild(n);
+  setTimeout(function(){ n.classList.add("finita"); }, 3000);
+  setTimeout(function(){ n.remove(); }, 3900);
+}
+if (eNatale()){ document.documentElement.classList.add("natale"); neveNatale(); }
 
 async function avvia(){
   collega();
